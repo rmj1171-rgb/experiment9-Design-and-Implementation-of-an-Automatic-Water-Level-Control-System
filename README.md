@@ -174,6 +174,8 @@ GND  ---| GND                |
 12. Observe the ADC value, water-level percentage, and water-level status.
 
 ---
+## CIRCUIT
+<img width="720" height="1600" alt="618d70c0-5bf6-43ee-818d-8c4cef9b8e57" src="https://github.com/user-attachments/assets/c96c1324-7362-4995-85c2-dcbb8d3064d0" />
 
 ## Expected Output
 <img width="878" height="727" alt="WhatsApp Image 2026-11-18 at 11 44 39 AM" src="https://github.com/user-attachments/assets/8ecbaced-5ace-46f4-9e1b-03f28346cb76" />
